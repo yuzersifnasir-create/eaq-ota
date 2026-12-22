@@ -1,0 +1,12 @@
+{
+  "version": "1.1",
+  "title": "Etho Alam Qilba Update",
+  "announcement": "Assalamu Alaikum! Offline prayer times, Saudi Umm al-Qura Hijri calendar, and Ge'ez Ethiopian calendar are synced.",
+  "hijriOffset": 0,
+  "fajrOffsetMinutes": 0,
+  "dhuhrOffsetMinutes": 0,
+  "asrOffsetMinutes": 0,
+  "maghribOffsetMinutes": 0,
+  "ishaOffsetMinutes": 0,
+  "adhanAudioUrl": ""
+}
